@@ -219,3 +219,7 @@ anna-app apps publish --dry-run
 - **Lead Architect:** Hammad ([@hammad986](https://github.com/hammad986))
 - **Platform:** [Anna AI OS](https://anna.partners)
 - **License:** MIT License. See [LICENSE](./LICENSE) for details.
+
+---
+
+*Founder of [PaperPlanePDF.me](https://paperplanepdf.me), an advanced PDF editor. Use it for free without signing in; some advanced features require an account, with 10 free OCR/AI uses per day.*
