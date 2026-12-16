@@ -1,0 +1,11 @@
+{
+  "$schema": "anna-executas-lock/v1",
+  "host": "https://anna.partners",
+  "executas": {
+    "ai-proposal-writer-anna": {
+      "tool_id": "tool-hammad-ai-proposal-writer-anna-84jkbu68",
+      "path": "./executas/ai-proposal-writer-anna",
+      "source": "working"
+    }
+  }
+}

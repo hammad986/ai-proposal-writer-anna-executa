@@ -1,8 +1,8 @@
-# Aetherion Labs — AI Proposal Writer 3.0
+# Aetherion Labs — Proposal Studio — AI Proposal Writer 4.0
 ### Autonomous RFP Intelligence, Voice-Powered Scoping, Okapi-BM25 RAG & Interactive Deal Studio for Anna AI OS
 
 [![Anna Platform](https://img.shields.io/badge/Anna_Platform-Store_App_#319-indigo.svg)](https://anna.partners/store/@hammad/ai-proposal-writer-anna)
-[![Version](https://img.shields.io/badge/Version-3.0.0-blue.svg)](./manifest.json)
+[![Version](https://img.shields.io/badge/Version-4.0.0-blue.svg)](./manifest.json)
 [![Build Status](https://img.shields.io/badge/Tests-46%2F46_Passing-brightgreen.svg)](./tests)
 [![Security & Privacy](https://img.shields.io/badge/Privacy-Zero_Data_Retention-success.svg)](./PRIVACY.md)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.2-blue.svg)](./tsconfig.json)
@@ -10,6 +10,8 @@
 [![License](https://img.shields.io/badge/License-MIT-orange.svg)](./LICENSE)
 
 ---
+
+> **4.0 — Free Local Core:** every core workflow (templates, editor, interactive pricing, RFP matrix, pipeline, e-signature, DOCX/PDF/Markdown/HTML export) works fully on-device, free, with no AI required. AI drafting via the bundled executa is an optional accelerator.
 
 ## 🌟 Executive Overview
 
@@ -219,7 +221,3 @@ anna-app apps publish --dry-run
 - **Lead Architect:** Hammad ([@hammad986](https://github.com/hammad986))
 - **Platform:** [Anna AI OS](https://anna.partners)
 - **License:** MIT License. See [LICENSE](./LICENSE) for details.
-
----
-
-*Founder of [PaperPlanePDF.me](https://paperplanepdf.me), an advanced PDF editor. Use it for free without signing in; some advanced features require an account, with 10 free OCR/AI uses per day.*

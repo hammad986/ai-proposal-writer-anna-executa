@@ -92,7 +92,7 @@ export function AppSidebar({
       <div className="p-3">
         <Button
           onClick={onNewProposal}
-          className={`w-full bg-gradient-to-r from-primary to-indigo-600 hover:opacity-95 text-primary-foreground shadow-sm shadow-primary/20 font-semibold transition ${
+          className={`w-full bg-gradient-to-r from-primary to-teal-600 hover:opacity-95 text-primary-foreground shadow-sm shadow-primary/20 font-semibold transition ${
             collapsed ? 'px-0 h-10 w-10 mx-auto justify-center rounded-xl' : 'h-10 text-xs gap-2 rounded-lg'
           }`}
           title="Create New Proposal"
@@ -134,7 +134,7 @@ export function AppSidebar({
                     </span>
                   )}
                   {item.tag && (
-                    <span className="ml-auto rounded-full bg-indigo-500/10 px-2 py-0.5 text-[9px] font-bold text-primary dark:bg-indigo-950/60 dark:text-indigo-300">
+                    <span className="ml-auto rounded-full bg-emerald-500/10 px-2 py-0.5 text-[9px] font-bold text-primary dark:bg-emerald-950/60 dark:text-emerald-300">
                       {item.tag}
                     </span>
                   )}
@@ -154,7 +154,7 @@ export function AppSidebar({
                 <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
                 Localhost Ready
               </span>
-              <span className="font-mono text-[10px]">v3.0.0</span>
+              <span className="font-mono text-[10px]">v4.0.0</span>
             </div>
             {activeProposalTitle && (
               <p className="text-[10px] text-muted-foreground truncate font-medium">
@@ -163,7 +163,7 @@ export function AppSidebar({
             )}
           </div>
         ) : (
-          <div className="flex justify-center" title="Localhost 3.0 Connected">
+          <div className="flex justify-center" title="Localhost 4.0 Connected">
             <span className="h-2 w-2 rounded-full bg-emerald-500" />
           </div>
         )}

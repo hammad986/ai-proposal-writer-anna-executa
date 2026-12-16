@@ -760,6 +760,7 @@ export function ClientPreviewModal({
               )}
             </div>
 
+
             {/* Display Verified Digital Signature if signed */}
             {proposal.signoff?.digitalSignature && (
               <div className="rounded-xl border border-emerald-500/30 bg-emerald-500/5 p-5 space-y-4">

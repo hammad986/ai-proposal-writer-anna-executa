@@ -202,7 +202,7 @@ export function CompanyKnowledgeView({
           <div className="flex items-center gap-2 mb-1">
             <span className="rounded-full bg-primary/10 px-2.5 py-0.5 text-xs font-bold text-primary flex items-center gap-1.5">
               <BookOpen className="h-3.5 w-3.5" />
-              Production RAG Engine 3.0
+              Production RAG Engine 4.0
             </span>
             <span className="rounded-full bg-emerald-500/10 px-2 py-0.5 text-[10px] font-bold text-emerald-600 dark:text-emerald-400">
               Okapi-BM25 &amp; Context Grounding

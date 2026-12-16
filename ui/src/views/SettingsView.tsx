@@ -45,7 +45,7 @@ export function SettingsView({
         <div className="flex items-center gap-2 mb-1">
           <span className="rounded-full bg-primary/10 px-2.5 py-0.5 text-xs font-bold text-primary flex items-center gap-1.5">
             <Settings className="h-3.5 w-3.5" />
-            Workspace Settings 3.0
+            Workspace Settings 4.0
           </span>
         </div>
         <h2 className="text-2xl font-black tracking-tight text-foreground">

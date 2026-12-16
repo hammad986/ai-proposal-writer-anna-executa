@@ -278,7 +278,7 @@ export function RfpIntelligenceView({
           <div className="flex items-center gap-2 mb-1">
             <span className="rounded-full bg-emerald-500/10 px-2.5 py-0.5 text-xs font-bold text-emerald-600 dark:text-emerald-400 flex items-center gap-1.5">
               <FileCheck className="h-3.5 w-3.5" />
-              Advanced RFP Intelligence 3.0
+              Advanced RFP Intelligence 4.0
             </span>
             <span className="rounded-full bg-primary/10 px-2 py-0.5 text-[10px] font-bold text-primary">
               Traceability Matrix &amp; Bid/No-Bid

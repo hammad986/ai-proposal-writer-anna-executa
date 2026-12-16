@@ -1,0 +1,8 @@
+{
+  "$schema": "anna-app-identity/v1",
+  "host": "https://anna.partners",
+  "app_id": 319,
+  "slug": "ai-proposal-writer-anna",
+  "handle": "hammad",
+  "first_published_at": "2026-09-25T08:25:43.297Z"
+}

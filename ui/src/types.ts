@@ -378,6 +378,7 @@ export interface GeneratedProposal {
   statusHistory?: StatusHistoryEntry[]
   versions?: ProposalVersionSnapshot[]
   signoff?: ClientSignoff
+  digitalSignature?: DigitalSignature & { signatureHash?: string }
   brandConfig?: Partial<BrandConfig>
   analytics?: ProposalAnalytics
   security?: ProposalSecurity

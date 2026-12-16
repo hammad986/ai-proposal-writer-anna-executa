@@ -180,7 +180,7 @@ export function TemplateGalleryView({
       <div className="border-b pb-6 space-y-1">
         <div className="flex items-center gap-2 mb-1">
           <span className="rounded-full bg-primary/10 px-2.5 py-0.5 text-xs font-bold text-primary">
-            Proposal Studio 3.0
+            Proposal Studio 4.0
           </span>
           <span className="text-xs font-medium text-muted-foreground">
             8+ Battle-Tested Blueprints

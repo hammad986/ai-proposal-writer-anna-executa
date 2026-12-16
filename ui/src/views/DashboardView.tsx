@@ -110,13 +110,13 @@ export function DashboardView({
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 space-y-8">
       {/* Top Welcome & KPIs */}
-      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b pb-6">
+      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 rounded-3xl bg-gradient-to-r from-emerald-700 via-teal-700 to-emerald-900 px-6 py-6 text-white shadow-lg shadow-emerald-900/20 [&_*]:!text-white [&_.bg-primary\/10]:bg-white/15">
         <div>
           <div className="flex items-center gap-3 mb-1.5">
             <AetherionLogo variant="horizontal" size="md" />
             <span className="rounded-full bg-primary/10 px-2.5 py-0.5 text-xs font-bold text-primary flex items-center gap-1.5">
               <Sparkles className="h-3.5 w-3.5" />
-              AI Proposal Studio 3.0
+              AI Proposal Studio 4.0
             </span>
           </div>
           <p className="text-sm text-muted-foreground mt-0.5">
@@ -126,19 +126,19 @@ export function DashboardView({
 
         {/* Quick Stats Grid */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-          <div className="rounded-xl border bg-card p-3 shadow-2xs space-y-0.5">
+          <div className="rounded-xl border border-white/25 bg-white/10 p-3 space-y-0.5 backdrop-blur">
             <span className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground">Active Deals</span>
             <p className="text-lg font-black text-foreground">{stats.totalCount}</p>
           </div>
-          <div className="rounded-xl border bg-card p-3 shadow-2xs space-y-0.5">
+          <div className="rounded-xl border border-white/25 bg-white/10 p-3 space-y-0.5 backdrop-blur">
             <span className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground">Active Pipeline</span>
             <p className="text-lg font-black text-primary truncate">{stats.totalPipeline}</p>
           </div>
-          <div className="rounded-xl border bg-card p-3 shadow-2xs space-y-0.5">
+          <div className="rounded-xl border border-white/25 bg-white/10 p-3 space-y-0.5 backdrop-blur">
             <span className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground">Won Value</span>
             <p className="text-lg font-black text-emerald-600 dark:text-emerald-400 truncate">{stats.wonValue}</p>
           </div>
-          <div className="rounded-xl border bg-card p-3 shadow-2xs space-y-0.5">
+          <div className="rounded-xl border border-white/25 bg-white/10 p-3 space-y-0.5 backdrop-blur">
             <span className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground">Win Rate</span>
             <p className="text-lg font-black text-foreground">{stats.winRate}</p>
           </div>

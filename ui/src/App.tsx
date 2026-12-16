@@ -64,7 +64,7 @@ export function App() {
       if (!clean || clean === 'dashboard' || clean === 'proposals') {
         setCurrentRoute('dashboard')
         setSelectedProposalId(null)
-        setWindowTitle('Dashboard — AI Proposal Studio 3.0')
+        setWindowTitle('Dashboard — AI Proposal Studio 4.0')
       } else if (clean === 'voice') {
         setCurrentRoute('voice')
         setSelectedProposalId(null)
@@ -169,7 +169,7 @@ export function App() {
         window.location.hash = '#/dashboard'
         setCurrentRoute('dashboard')
         setSelectedProposalId(null)
-        setWindowTitle('Dashboard — AI Proposal Studio 3.0')
+        setWindowTitle('Dashboard — AI Proposal Studio 4.0')
       } else if (route === 'studio') {
         const targetId = proposalId || selectedProposalId || proposals[0]?.id
         if (targetId) {
@@ -292,7 +292,7 @@ export function App() {
       <div className="flex h-screen w-full items-center justify-center bg-background">
         <div className="text-center space-y-3">
           <div className="h-8 w-8 animate-spin rounded-full border-2 border-primary border-t-transparent mx-auto" />
-          <p className="text-sm text-muted-foreground font-medium">Connecting to AI Proposal Studio 3.0...</p>
+          <p className="text-sm text-muted-foreground font-medium">Connecting to AI Proposal Studio 4.0...</p>
         </div>
       </div>
     )

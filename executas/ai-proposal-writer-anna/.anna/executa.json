@@ -1,0 +1,9 @@
+{
+  "$schema": "anna-executa-identity/v1",
+  "host": "https://anna.partners",
+  "executa_id": 1153,
+  "tool_id": "tool-hammad-ai-proposal-writer-anna-84jkbu68",
+  "slug": "ai-proposal-writer-anna",
+  "executa_type": "tool",
+  "first_published_at": "2026-09-25T09:35:48.732Z"
+}

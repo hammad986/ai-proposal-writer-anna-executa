@@ -108,7 +108,7 @@ export function DealPipelineView({
           <div className="flex items-center gap-2 mb-1">
             <span className="rounded-full bg-primary/10 px-2.5 py-0.5 text-xs font-bold text-primary flex items-center gap-1.5">
               <Kanban className="h-3.5 w-3.5" />
-              Deal Pipeline CRM 3.0
+              Deal Pipeline CRM 4.0
             </span>
             <span className="text-xs font-medium text-muted-foreground">
               {filteredProposals.length} Proposals Tracked

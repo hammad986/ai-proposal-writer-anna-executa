@@ -297,6 +297,7 @@ export function PricingBuilder({
               className="w-full rounded-md border bg-background p-2.5 text-xs text-foreground focus:ring-1 focus:ring-primary"
             />
           </div>
+
         </div>
 
         {/* Totals Breakdown Card */}

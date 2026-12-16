@@ -13,9 +13,9 @@ export default {
         background: 'hsl(var(--background))',
         foreground: 'hsl(var(--foreground))',
         primary: {
-          DEFAULT: '#6366f1',
+          DEFAULT: '#059669',
           foreground: '#ffffff',
-          hover: '#4f46e5',
+          hover: '#047857',
         },
         muted: {
           DEFAULT: 'hsl(var(--muted))',
@@ -27,8 +27,8 @@ export default {
         },
       },
       borderRadius: {
-        lg: '8px',
-        md: '6px',
+        lg: '14px',
+        md: '10px',
         sm: '4px',
       },
     },

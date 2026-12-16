@@ -12,3 +12,11 @@ build-win/
 .vite/
 
 node_modules
+.venv/
+executas/*/dist/
+executas/*/build/
+executas/*/build-win/
+.env
+.env.*
+!.env.example
+bundle/assets/

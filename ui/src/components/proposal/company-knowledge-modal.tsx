@@ -69,6 +69,7 @@ export function CompanyKnowledgeModal({
   toast: {
     success: (msg: string) => void
     error: (msg: string) => void
+    info?: (msg: string) => void
   }
 }) {
   const [assets, setAssets] = useState<CompanyKnowledgeAsset[]>(DEFAULT_ASSETS)
@@ -116,7 +117,7 @@ export function CompanyKnowledgeModal({
     const updated = assets.filter((a) => a.id !== id)
     setAssets(updated)
     await storageSet(STORAGE_KNOWLEDGE_KEY, updated)
-    toast.info('Knowledge asset removed.')
+    toast.info?.('Knowledge asset removed.')
   }
 
   const handleInjectIntoProposal = (asset: CompanyKnowledgeAsset) => {

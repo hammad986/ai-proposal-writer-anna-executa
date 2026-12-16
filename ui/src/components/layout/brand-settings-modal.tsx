@@ -37,7 +37,7 @@ export function BrandSettingsModal({
         {/* Header */}
         <div className="flex items-start justify-between border-b pb-4">
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-50 dark:bg-indigo-950/40 text-primary">
+            <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-primary">
               <Palette className="h-5 w-5" />
             </div>
             <div>
